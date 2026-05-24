@@ -1,0 +1,17 @@
+# 1. روح لمجلد مشروعك
+cd my-novels
+
+# 2. ابدأ Git
+git init
+
+# 3. أضف كل الملفات
+git add .
+
+# 4. احفظ نسخة
+git commit -m "first commit"
+
+# 5. اربط بالـ repo (غيّر USERNAME باسمك)
+git remote add origin https://github.com/USERNAME/novel-rater.git
+
+# 6. ارفع الكود
+git push -u origin main
